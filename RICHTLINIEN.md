@@ -23,6 +23,11 @@ Stand: 01.11.2026 · E-Book-Seite: https://depiq.io/de/book/ · Grundlage: Socia
 > 5. **Hinweis am Ende ab 01.12.:** Hauptziel ist das E-Book (§2 4a), auf allen Beiträgen außer Börsen-Frühstück. Börsen-Frühstück behält „kostenlos bei depiq starten“.
 > 6. **Absichts-Kanäle zählen mit:** Amazon-Buch, Flyer (QR-Codes), Wissensartikel (Suchmaschine) und Pinterest arbeiten langfristig. Die Wochenauswertung bewertet Social Media deshalb nicht allein nach Aufrufen.
 > 7. **Messen ab 01.12. (Reihenfolge):** E-Book-Anmeldungen und Registrierungen pro Woche (Jürgen nennt die Zahlen, solange es keine automatische Quelle gibt; fehlt sie, als „offen“ vermerken, nicht schätzen) → neue Follower je Kanal → Reaktionen → Aufrufe. Gesichtsvideos getrennt von automatischen Beiträgen auswerten.
+> 9. **Facebook: Textbeiträge statt Fotobeiträge (Test 01.12.–14.12.2026, Jürgen, 28.11.2026: „wir sind in der Optimierungsphase“).** Befund Meta Business-Dashboard 28.11.2026, Aufrufe pro Beitrag: **Text 111, Reels 79, Fotos 5.** Deshalb:
+>    - **Börsen-Frühstück auf Facebook als reiner Textbeitrag** (Mo–Fr 7:30): eigener Metricool-Beitrag nur mit Provider `facebook`, `facebookData.type` = `POST`, **media leer**. Text = der Börsen-Frühstück-Text in voller Länge (die 3 Karten als Sätze ausgeschrieben, nicht als Bild), endet mit einer Frage an die Leser. Instagram-Story und X bleiben unverändert (eigene Beiträge mit Bildern).
+>    - **Keine Foto- oder Bildbeiträge mehr auf Facebook** (auch keine Karussells). Reels laufen auf Facebook unverändert weiter mit.
+>    - **Instagram unverändert:** Reels plus Story vom Börsen-Frühstück (Instagram hat keine reinen Textbeiträge).
+>    - **Auswertung am Montag, 15.12.2026** in der Wochenauswertung: Aufrufe pro Beitrag Facebook-Text gegen die Ausgangswerte oben, dazu Reaktionen und neue Facebook-Follower. Ergebnis und Entscheidung (beibehalten oder zurück) in `auswertung/protokoll.md`. Zählt nicht zu den höchstens 2 Tests pro Woche des Autopiloten.
 > 8. **Autopilot:** Dieser Wechsel ist der Ausgangspunkt ab 01.12. und zählt nicht zu den höchstens 2 Tests pro Woche. Die beiden „ersten geplanten Tests“ unten (Geschichten-Haken, Design-Variante) und die Tweet-Karte (§3 7b) laufen darauf auf.
 
 > 🤖 **Autopilot ab 01.12.2026 (Jürgen, 10.11.2026: „passt“).** Die geplante Aufgabe „depiq Wochenauswertung“ wertet ab dann jeden Montag aus UND setzt Änderungen selbst um, ohne auf Jürgen zu warten. Alle Beiträge gehen ab 01.12. ohne Entwurf raus (draft false, autoPublish true).
@@ -109,7 +114,7 @@ Menschen reagieren auf Gefühle, nicht auf Text. Jeder Beitrag folgt deshalb dem
 ## 4. Serien und Wochenplan
 | Serie | Tag | Format | Kanäle |
 |---|---|---|---|
-| Börsen-Frühstück | Mo–Fr 7:30 (ab 11.11.2026 Test: nur X, Instagram-Story, Facebook) | 3 Karten 1080 × 1350, Story 1080 × 1920 | X (Jürgen), Facebook, Instagram-Story |
+| Börsen-Frühstück | Mo–Fr 7:30 (ab 11.11.2026 Test: nur X, Instagram-Story, Facebook) | 3 Karten 1080 × 1350, Story 1080 × 1920; **ab 01.12.2026 Facebook als reiner Textbeitrag ohne Bild** | X (Jürgen), Facebook, Instagram-Story |
 | Aktie im Check | Mo–Fr 16:00 (ab 11.11.2026); **ab 01.12.2026 Mo, Mi, Fr 16:00** | Karussell 5 Bilder + Short | TikTok-Fotostrecke, YouTube Short, Instagram- und Facebook-Reel, X (Jürgen) |
 | Selbst gesprochen | Di und Do (ab 11.11.2026); **ab 01.12.2026 Di, Do, Sa** | Video 20–40 s mit Untertiteln, Haken in 1–2 s | TikTok, YouTube, Instagram, Facebook |
 | Mythos-Check | Montag 18:00 | Reel | Instagram, Facebook, TikTok, X (Video) |
