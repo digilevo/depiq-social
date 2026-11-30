@@ -16,6 +16,14 @@ Pflicht in jedem Beitrag. Grundlage ist `offenlegung.md`. Steht die Firma nicht 
 Ab 11.11.2026 (Test-Strategie): Montag bis Freitag. TikTok-Fotostrecke (JPEG, ohne Musik), YouTube Short (Musik ruhig), Instagram- und Facebook-Reel (Bilder-Video mit depiq-Sound, `_Ton.mp4`) um 16:00 Uhr als Entwurf in Metricool. Jürgen gibt frei und postet X selbst (Bild 1–4).
 Dienstags und donnerstags zusätzlich ein Sprechtext für Jürgen in `selbst/JJJJ-MM-TT_sprechtext-<firma>.md` (rund 30 Sekunden, 70–80 Wörter, Ich-Form, Haken im ersten Satz, keine Empfehlung, keine Prognose, Offenlegung am Ende).
 
+**Ab 01.12.2026 (Strategiewechsel, RICHTLINIEN.md oben; Stand-Werte unter „Aktueller Stand (Autopilot)“; gilt vor dem Text der geplanten Aufgabe, solange dieser noch „Mo–Fr“ nennt):**
+- Beitrag nur noch **Montag, Mittwoch, Freitag 16:00**, ohne Entwurf (draft false). Nächster Termin im Text: Mo → „Mittwoch“, Mi → „Freitag“, Fr → „Montag“.
+- **Dienstag und Donnerstag: kein Beitrag, nur Sprechtext** für Jürgens Video (Aktie vom Vortag oder ein Gefühls-Thema aus §4g). **Freitags zusätzlich ein zweiter Sprechtext für Samstag.** Jeder Sprechtext 20–40 Sekunden, Haken in den ersten 1–2 Sekunden (Gefühl oder Widerspruch, kein „Hallo“), dann Aussage, Auflösung, Frage; je Datei 3 Haken-Varianten zur Auswahl.
+- **Bild 1 = Tweet-Karte** (`vorlage/varianten/tweetkarte.html`, `node vorlage/varianten/render-tweetkarte.js <json> <ziel>`, Muster `vorlage/varianten/beispiel_tweetkarte.json`), Seiten 2–5 wie bisher aus der Karussell-Vorlage (hell). Test laut Protokoll, Bewertung 14.12.
+- **Hinweis am Ende** statt der depiq-Zeile: „📘 Mein E-Book „Depot-IQ“ ist da: kostenlos holen, Link im Profil. Auch als Buch bei Amazon.“
+- **Haken-Test (Test A):** Mi 02.12., Mo 07.12., Fr 11.12. Geschichten-Haken; Fr 04.12., Mi 09.12., Mo 14.12. Schmerz-Haken. In „Bereits behandelt“ die Variante notieren.
+- **YouTube-Titel-Test (Test B):** bis 06.12. und 14.–20.12. „Gefühl zuerst“, 07.–13.12. wie bisher. In „Bereits behandelt“ notieren.
+
 ## Design: immer hell (ab 17.11.2026, Jürgen: „wir haben definiert, alles im hell-modus umzustellen“)
 Jede Folge im hellen Design: in der JSON `"design": "hell"` setzen (gleiches Rendern mit `render-karussell.js`). Kein Wechsel hell/dunkel mehr; der Test 16.11.–27.11. ist beendet. Die dunkle Grundvorlage bleibt nur als Rückfall erhalten.
 

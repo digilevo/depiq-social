@@ -69,4 +69,6 @@ Ein 1080 px breites Bild erscheint am Handy etwa 390 px breit. Deshalb:
 - `boersen/JJJJ-MM-TT_X.txt`: unter 280 Zeichen
 - `boersen/JJJJ-MM-TT_FB.txt`: höchstens 600 Zeichen
 
+**Facebook ab 01.12.2026 als reiner Textbeitrag (Test 01.–14.12.2026, Jürgen 28.11.; RICHTLINIEN.md Strategiewechsel Punkt 9):** Der Facebook-Beitrag um 7:30 hat **keine Bilder** (media leer, facebookData type POST, eigener Post nur mit Provider facebook). `_FB.txt` enthält dann den Börsen-Frühstück-Text in voller Länge: Kopf, Stimmungs-Zeile (wenn belegt), die Indizes in einem Satz, Top-Gewinner und Top-Verlierer als Sätze (falls Karte 2 belegt), die 3 News als ganze Sätze, die Einordnung, eine Frage an die Leser (Gefühl oder Einschätzung, nie Geld), depiq-Zeile, „Keine Anlageberatung.“, #Börse. Höchstens 1.200 Zeichen. Instagram-Story und X bleiben mit Bildern. Auswertung am 15.12. in der Wochenauswertung. Gilt vor dem Text der geplanten Aufgabe, solange dieser noch Bilder für Facebook nennt.
+
 Regeln: nur belegte Fakten vom selben Morgen (zwei übereinstimmende Quellen), keine Prognosen, keine Kauf- oder Verkaufsempfehlung, Gewinner und Verlierer nur als Fakt ohne Wertung, News immer mit klarem Absender („Europäische Zentralbank“, nie nur „Notenbank“), „Keine Anlageberatung“ im Text und im Bild. Unsichere Werte lieber weglassen.
