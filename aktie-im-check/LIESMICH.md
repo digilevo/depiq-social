@@ -19,9 +19,14 @@ Dienstags und donnerstags zusätzlich ein Sprechtext für Jürgen in `selbst/JJJ
 **Ab 01.12.2026 (Strategiewechsel, RICHTLINIEN.md oben; Stand-Werte unter „Aktueller Stand (Autopilot)“; gilt vor dem Text der geplanten Aufgabe, solange dieser noch „Mo–Fr“ nennt):**
 - Beitrag nur noch **Montag, Mittwoch, Freitag 16:00**, ohne Entwurf (draft false). Nächster Termin im Text: Mo → „Mittwoch“, Mi → „Freitag“, Fr → „Montag“.
 - **Dienstag und Donnerstag: kein Beitrag, nur Sprechtext** für Jürgens Video (Aktie vom Vortag oder ein Gefühls-Thema aus §4g). **Freitags zusätzlich ein zweiter Sprechtext für Samstag.** Jeder Sprechtext 20–40 Sekunden, Haken in den ersten 1–2 Sekunden (Gefühl oder Widerspruch, kein „Hallo“), dann Aussage, Auflösung, Frage; je Datei 3 Haken-Varianten zur Auswahl.
-- **Bild 1 = Tweet-Karte** (`vorlage/varianten/tweetkarte.html`, `node vorlage/varianten/render-tweetkarte.js <json> <ziel>`, Muster `vorlage/varianten/beispiel_tweetkarte.json`), Seiten 2–5 wie bisher aus der Karussell-Vorlage (hell). Test laut Protokoll, Bewertung 14.12.
+- **Bild 1 = Tweet-Karte** (`vorlage/varianten/tweetkarte.html`, `node vorlage/varianten/render-tweetkarte.js <json> <ziel>`, Muster `vorlage/varianten/beispiel_tweetkarte.json`), Seiten 2–5 wie bisher aus der Karussell-Vorlage (hell). Bewertet 14.12.: bleibt, ab 16.12. im Wechsel mit der Gefühlskarte (Test C).
+- **Design-Test C (Autopilot, 16.–30.12.): Bild 1 = Gefühlskarte** an **Mi 16.12., Mo 21.12., Mi 30.12.**; an Fr 18.12., Mi 23.12., Mo 28.12. (und an Feiertagen) Tweet-Karte. Gefühlskarte: `node vorlage/varianten/render-gefuehlskarte.js <json> karussell/…<firma>_1` (erzeugt `_1.png/.jpg` und `_1_Story.png/.jpg` wie die Tweet-Karte), Muster `vorlage/varianten/beispiel_gefuehlskarte.json`, Felder im Kopf von `gefuehlskarte.html`:
+  - `gefuehl` = `schreck` (Aktie fällt), `freude` (Aktie steigt nach schwerer Zeit) oder `verwirrt` (Nachricht und Kurs passen nicht zusammen); `linie` = `runter`, `hoch` oder `zickzack`; `zahl` = Kernzahl (z. B. „−8 %“, höchstens 8 Zeichen).
+  - `blase` = das Gefühl des Lesers in höchstens rund 18 Zeichen („Rekord – und Rot?!“, „Hä? Wieso das?“, „Endlich Grün!“). **Nie eine Handlung** (kein „Verkaufen?!“, „Kaufen!“, „Ich bleib dabei“: das wäre eine Empfehlung).
+  - `titel` = Schmerz-/Widerspruchs-Haken in höchstens 6 Wörtern, Schlüsselwort in `<em>`; `satz` = ein Satz mit Firma und Zahl (höchstens rund 90 Zeichen).
+  - Bei „ÜBERLAUF“ kürzen. Bild ansehen (Read): Gesicht, Blase, Zahl und Logo sichtbar. In „Bereits behandelt“ „Test C: Gefühlskarte“ bzw. „Tweet-Karte“ notieren.
 - **Hinweis am Ende** statt der depiq-Zeile: „📘 Mein E-Book „Depot-IQ“ ist da: kostenlos holen, Link im Profil. Auch als Buch bei Amazon.“
-- **Haken-Test (Test A):** Mi 02.12., Mo 07.12., Fr 11.12. Geschichten-Haken; Fr 04.12., Mi 09.12., Mo 14.12. Schmerz-Haken. In „Bereits behandelt“ die Variante notieren.
+- **Haken:** ab 16.12. immer Schmerz-/Widerspruchs-Haken (Test A mit Geschichten-Haken „Beispiel: <Vorname> …“ am 14.12. zurückgenommen, zwei Wochen schwächer).
 - **YouTube-Titel-Test (Test B):** bis 06.12. und 14.–20.12. „Gefühl zuerst“, 07.–13.12. wie bisher. In „Bereits behandelt“ notieren.
 
 ## Design: immer hell (ab 17.11.2026, Jürgen: „wir haben definiert, alles im hell-modus umzustellen“)

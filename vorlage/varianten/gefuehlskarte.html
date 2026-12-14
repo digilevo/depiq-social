@@ -1,0 +1,136 @@
+<!doctype html><html lang="de"><head><meta charset="utf-8">
+<!-- Design-Variante „Gefühlskarte“ (Autopilot Test C, 14.12.2026; zweiter „erster geplanter Test“ aus RICHTLINIEN.md:
+     größere, kürzere Überschrift, weniger Text, ein Gefühl im ersten Bild statt Zahlentabelle).
+     Einsatz: Bild 1 bei „Aktie im Check“ an den Tagen, die auswertung/protokoll.md nennt. Seiten 2–5 unverändert.
+     Große Illustration (Anleger am Bildschirm mit Gefühl), Sprechblase, Kurslinie mit der Kernzahl, darunter Überschrift und EIN Satz.
+     Hell wie die Tweet-Karte, Themen-Pille oben links, Logo oben rechts. Grundvorlagen bleiben unverändert.
+     Aufruf: gefuehlskarte.html?format=feed|story   (feed 1080 × 1350, story 1080 × 1920)
+     Daten (JSON, siehe render-gefuehlskarte.js):
+     { "thema":{"name":"Aktien & Börse","farbe":"#2563eb","symbol":"M3 17l6-6 4 4 8-8M14 7h7v7"},
+       "gefuehl":"schreck" | "freude" | "verwirrt",       Gesicht und Farbe (rot / grün / lila)
+       "linie":"runter" | "hoch" | "zickzack",            Kurslinie auf dem Bildschirm
+       "zahl":"−8 %",                                     Kernzahl auf dem Bildschirm, höchstens 8 Zeichen
+       "blase":"Rekord – und Rot?!",                      Gefühl des Lesers, höchstens rund 18 Zeichen.
+                                                          NIE eine Handlung (kein „Verkaufen?!“, kein „Ich bleib dabei“, kein „Kaufen!“)
+       "titel":"Rekordzahlen. Und <em>trotzdem Rot?</em>",  höchstens 6 Wörter, Schlüsselwort in <em>
+       "satz":"Marvell meldet +52 % Umsatz. Die Aktie fällt rund 8 %.",  EIN Satz, höchstens rund 90 Zeichen
+       "seiten":5 }                                       Gesamtzahl der Seiten für „Wischen ➜ 1/5“ -->
+<style>
+@font-face{font-family:'DM Sans';font-weight:500;src:url(../schrift/dm-sans-500.woff2)}
+@font-face{font-family:'DM Sans';font-weight:700;src:url(../schrift/dm-sans-700.woff2)}
+@font-face{font-family:'DM Sans';font-weight:800;src:url(../schrift/dm-sans-800.woff2)}
+:root{--tf:#2563eb;--ink:#1c1f3a;--leise:#4a4f72;--g:#be123c;--gh:#fee2e7}
+.freude{--g:#0f766e;--gh:#ccfbf1}
+.verwirrt{--g:#6d28d9;--gh:#ede9fe}
+*{box-sizing:border-box;margin:0}
+html,body{width:1080px;height:1350px;overflow:hidden}
+html.story,html.story body{height:1920px}
+body{font-family:'DM Sans',sans-serif;color:var(--ink);background:#fbf7f1}
+.bg{position:absolute;inset:0;background:radial-gradient(ellipse 85% 40% at 60% 32%,var(--gh),transparent 72%),radial-gradient(ellipse 80% 30% at 0% 0%,rgba(196,181,253,.35),transparent 70%),radial-gradient(ellipse 70% 25% at 100% 100%,rgba(94,234,212,.28),transparent 70%),#fbf7f1}
+.akzent{position:absolute;left:0;right:0;top:0;height:10px;background:var(--tf)}
+.seite{position:absolute;inset:0;padding:56px 56px 48px;display:flex;flex-direction:column;gap:22px}
+.story .seite{padding:170px 56px 250px;gap:36px}
+.kopf{display:flex;justify-content:space-between;align-items:center}
+.pille{display:inline-flex;align-items:center;gap:12px;font-size:32px;font-weight:800;padding:10px 22px;border-radius:999px;border:2px solid var(--tf);color:var(--tf);background:color-mix(in srgb,var(--tf) 12%,#fff)}
+.pille svg{width:34px;height:34px;stroke:var(--tf)}
+.kopf img{height:64px}
+.bild{flex:1;min-height:0;display:flex;align-items:center;justify-content:center}
+.bild svg{width:100%;height:100%}
+h1{font-size:92px;font-weight:800;line-height:1.02;letter-spacing:-.025em}
+h1 em{font-style:normal;color:var(--g)}
+.satz{font-size:44px;line-height:1.25;color:#2d3152;font-weight:600}
+.fuss{display:flex;justify-content:space-between;font-size:34px;color:var(--leise);font-weight:500;margin-top:6px}
+.fuss b{color:var(--ink)}
+</style></head><body><div class="bg"></div><div class="akzent"></div>
+<div class="seite" id="seite">
+  <div class="kopf"><span class="pille" id="pille"></span><img src="../logo-light.svg" alt="depiq"></div>
+  <div class="bild" id="bild"></div>
+  <h1 id="titel"></h1>
+  <p class="satz" id="satz"></p>
+  <div class="fuss"><span>Keine Anlageberatung</span><span id="nr"></span></div>
+</div>
+<script>
+const q = new URLSearchParams(location.search);
+if (q.get('format') === 'story') document.documentElement.classList.add('story');
+const FARBE = { schreck: '#e11d48', freude: '#0d9488', verwirrt: '#7c3aed' };
+const DEFS = `<defs>
+  <linearGradient id="hemd" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#818cf8"/><stop offset="1" stop-color="#4f46e5"/></linearGradient>
+  <linearGradient id="haut" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd9b8"/><stop offset="1" stop-color="#f0bb92"/></linearGradient>
+  <linearGradient id="haar" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4b3866"/><stop offset="1" stop-color="#2a1f3d"/></linearGradient>
+  <linearGradient id="screen" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1b1f4a"/><stop offset="1" stop-color="#121538"/></linearGradient>
+  <filter id="schatten" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="12" stdDeviation="14" flood-color="#1c1f3a" flood-opacity=".22"/></filter>
+  <filter id="leuchten"><feGaussianBlur stdDeviation="6"/></filter>
+</defs>`;
+const kopf = (gesicht) => `
+  <ellipse cx="-92" cy="128" rx="16" ry="22" fill="url(#haut)"/><ellipse cx="92" cy="128" rx="16" ry="22" fill="url(#haut)"/>
+  <circle cx="0" cy="118" r="92" fill="url(#haut)"/>
+  <path d="M-94 112 Q-98 18 0 16 Q98 18 96 104 Q80 66 40 58 Q20 74 -14 66 Q-50 60 -72 80 Q-86 92 -94 112Z" fill="url(#haar)"/>
+  <path d="M-6 132 q6 14 0 22" stroke="#d99b74" stroke-width="5" fill="none" stroke-linecap="round"/>
+  ${gesicht}`;
+const koerper = `
+    <path d="M-150 470 Q-150 268 0 256 Q150 268 150 470 Z" fill="url(#hemd)" filter="url(#schatten)"/>
+    <path d="M-30 262 L0 300 L30 262" fill="#c7d2fe"/>
+    <rect x="-24" y="200" width="48" height="66" rx="18" fill="#f0bb92"/>`;
+const figur = (g) => {
+  if (g === 'schreck') return `<g transform="translate(800,230)">${koerper}
+    ${kopf(`<ellipse cx="-34" cy="112" rx="24" ry="26" fill="#fff"/><ellipse cx="34" cy="112" rx="24" ry="26" fill="#fff"/>
+      <circle cx="-34" cy="116" r="9" fill="#1e1b4b"/><circle cx="34" cy="116" r="9" fill="#1e1b4b"/>
+      <path d="M-62 74 L-16 86 M62 74 L16 86" stroke="#2a1f3d" stroke-width="9" stroke-linecap="round"/>
+      <ellipse cx="0" cy="178" rx="24" ry="30" fill="#7f1d1d"/><ellipse cx="0" cy="192" rx="14" ry="10" fill="#f87171"/>
+      <path d="M96 56 q16 30 0 40 q-16 -10 0 -40Z" fill="#38bdf8"/><path d="M-110 86 q13 25 0 33 q-13 -8 0 -33Z" fill="#38bdf8"/>`)}
+    <path d="M-128 300 Q-170 220 -118 150" stroke="url(#hemd)" stroke-width="54" fill="none" stroke-linecap="round"/>
+    <path d="M128 300 Q170 220 118 150" stroke="url(#hemd)" stroke-width="54" fill="none" stroke-linecap="round"/>
+    <circle cx="-112" cy="140" r="32" fill="url(#haut)"/><circle cx="112" cy="140" r="32" fill="url(#haut)"/></g>`;
+  if (g === 'verwirrt') return `<g transform="translate(800,230)">${koerper}
+    ${kopf(`<circle cx="-34" cy="116" r="11" fill="#1e1b4b"/><circle cx="34" cy="116" r="11" fill="#1e1b4b"/>
+      <path d="M-60 84 q24 -18 44 -4" stroke="#2a1f3d" stroke-width="9" fill="none" stroke-linecap="round"/>
+      <path d="M16 92 L60 92" stroke="#2a1f3d" stroke-width="9" stroke-linecap="round"/>
+      <path d="M-26 176 q14 -10 26 0 q14 10 28 -2" stroke="#7f1d1d" stroke-width="9" fill="none" stroke-linecap="round"/>`)}
+    <path d="M128 310 Q170 250 110 200" stroke="url(#hemd)" stroke-width="54" fill="none" stroke-linecap="round"/>
+    <circle cx="98" cy="190" r="30" fill="url(#haut)"/>
+    <text x="150" y="40" font-family="DM Sans" font-weight="800" font-size="96" fill="#7c3aed">?</text>
+    <text x="200" y="110" font-family="DM Sans" font-weight="800" font-size="64" fill="#a78bfa">?</text></g>`;
+  return `<g transform="translate(800,230)">${koerper}
+    ${kopf(`<path d="M-54 116 q20 -16 40 0 M14 116 q20 -16 40 0" stroke="#1e1b4b" stroke-width="8" fill="none" stroke-linecap="round"/>
+      <ellipse cx="-58" cy="150" rx="16" ry="9" fill="#fb7185" opacity=".35"/><ellipse cx="58" cy="150" rx="16" ry="9" fill="#fb7185" opacity=".35"/>
+      <path d="M-34 160 q34 34 68 0" stroke="#7f1d1d" stroke-width="9" fill="#fff" stroke-linecap="round"/>`)}
+    <path d="M-128 300 Q-176 230 -150 150" stroke="url(#hemd)" stroke-width="54" fill="none" stroke-linecap="round"/>
+    <path d="M128 300 Q176 230 150 150" stroke="url(#hemd)" stroke-width="54" fill="none" stroke-linecap="round"/>
+    <circle cx="-150" cy="136" r="32" fill="url(#haut)"/><circle cx="150" cy="136" r="32" fill="url(#haut)"/></g>`;
+};
+const LINIEN = {
+  runter: { p: '70,120 140,140 200,110 270,215 320,195 390,300 430,330', pf: 'M408 300 l26 34 l12 -44' },
+  hoch: { p: '70,320 130,270 180,300 240,210 290,240 350,150 430,100', pf: 'M396 92 l38 6 l-10 38' },
+  zickzack: { p: '70,300 130,170 190,240 250,120 310,260 370,170 430,210', pf: '' }
+};
+const laptop = (linie, zahl, farbe) => {
+  const l = LINIEN[linie] || LINIEN.runter;
+  const breit = Math.max(170, zahl.length * 34 + 40);
+  return `<g transform="translate(30,170)" filter="url(#schatten)">
+    <rect x="0" y="0" width="500" height="380" rx="26" fill="#0b0f2e"/>
+    <rect x="18" y="18" width="464" height="344" rx="16" fill="url(#screen)"/>
+    <g stroke="#ffffff" stroke-opacity=".08" stroke-width="2"><line x1="40" y1="120" x2="460" y2="120"/><line x1="40" y1="200" x2="460" y2="200"/><line x1="40" y1="280" x2="460" y2="280"/></g>
+    <polyline points="${l.p}" fill="none" stroke="${farbe}" stroke-width="16" stroke-linejoin="round" stroke-linecap="round" opacity=".45" filter="url(#leuchten)"/>
+    <polyline points="${l.p}" fill="none" stroke="${farbe}" stroke-width="12" stroke-linejoin="round" stroke-linecap="round"/>
+    ${l.pf ? `<path d="${l.pf}" fill="none" stroke="${farbe}" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>` : ''}
+    <rect x="36" y="30" width="${breit}" height="74" rx="14" fill="#fff"/>
+    <text x="${36 + breit / 2}" y="85" text-anchor="middle" font-family="DM Sans" font-weight="800" font-size="54" fill="${farbe}">${zahl}</text>
+    <path d="M-30 380 h560 l-30 34 h-500z" fill="#1e1b4b"/></g>`;
+};
+const blase = (text, farbe) => `<g filter="url(#schatten)">
+    <path d="M560 20 h480 a30 30 0 0 1 30 30 v88 a30 30 0 0 1 -30 30 h-200 l-46 48 v-48 h-234 a30 30 0 0 1 -30 -30 v-88 a30 30 0 0 1 30 -30Z" fill="#fff" stroke="${farbe}" stroke-width="5"/></g>
+  <text x="800" y="114" text-anchor="middle" font-family="DM Sans" font-weight="800" font-size="${text.length > 16 ? 48 : 56}" fill="${farbe}" id="blasentext">${text}</text>`;
+window.zeichne = d => {
+  const t = d.thema || {name:'Aktien & Börse',farbe:'#2563eb',symbol:'M3 17l6-6 4 4 8-8M14 7h7v7'};
+  const g = FARBE[d.gefuehl] ? d.gefuehl : 'schreck';
+  document.body.className = g;
+  document.documentElement.style.setProperty('--tf', t.farbe);
+  document.getElementById('pille').innerHTML = `<svg viewBox="0 0 24 24" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="${t.symbol}"/></svg>${t.name}`;
+  const farbe = FARBE[g];
+  document.getElementById('bild').innerHTML = `<svg viewBox="0 0 1100 760" preserveAspectRatio="xMidYMid meet">${DEFS}${laptop(d.linie || 'runter', d.zahl || '', farbe)}${figur(g)}${blase(d.blase || '', farbe)}</svg>`;
+  document.getElementById('titel').innerHTML = d.titel;
+  document.getElementById('satz').textContent = d.satz || '';
+  const n = d.seiten || 5;
+  document.getElementById('nr').innerHTML = `<b>Wischen ➜</b> 1/${n}`;
+};
+</script></body></html>
