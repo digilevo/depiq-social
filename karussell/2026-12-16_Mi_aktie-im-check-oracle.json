@@ -1,0 +1,26 @@
+{
+ "serie": "AKTIE IM CHECK",
+ "design": "hell",
+ "thema": {
+  "name": "Aktien & Börse",
+  "farbe": "#2563eb",
+  "symbol": "M3 17l6-6 4 4 8-8M14 7h7v7"
+ },
+ "seiten": [
+  {
+   "html": "<p class='unter' style='font-size:46px'>Endlich Grün. Und trotzdem weit unten.</p><h1 style='font-size:88px'>Oracle:<br><em>+9,9 %</em></h1><p style='font-size:30px;color:#a9aed6'>Schlusskurs 15.12.2026. 🔖 Speichern</p>"
+  },
+  {
+   "html": "<h2>Was ist <em>passiert?</em></h2><style>.k .box{padding:24px 26px;gap:8px}.k .box p{font-size:36px}.k .sym{font-size:56px}</style><div class='zwei k'><div class='box a'><div class='sym'>📈</div><h3>Umsatz +38 %</h3><p>22,1 Mrd. $ in drei Monaten. Mehr als erwartet.</p></div><div class='box a'><div class='sym'>☁️</div><h3>Cloud +80 %</h3><p>Firmen mieten Rechenleistung, vor allem für KI.</p></div><div class='box b'><div class='sym'>💸</div><h3>Viel Geld weg</h3><p>24,4 Mrd. $ mehr ausgegeben als eingenommen.</p></div><div class='box b'><div class='sym'>📉</div><h3>Gewinn −10 %</h3><p>Je Aktie 2,04&nbsp;$, bereinigt. Erwartet: 1,89&nbsp;$.</p></div></div><p style='font-size:30px;color:#a9aed6'>Im Vorjahr half ein einmaliger Verkauf. Ohne ihn: Gewinn je Aktie +33 %. Quartal bis 30.11.2026.</p>"
+  },
+  {
+   "html": "<h2>Warum sich +10 % <em>klein anfühlen</em></h2><p><b>Beispiel:</b> 1.000 € fallen um 60 %. Dann kommen 10 % dazu.</p><div class='balken'><div class='bz'><div class='l'><span>Am Hoch</span><span>1.000 €</span></div><div class='s'><i style='width:100%;background:linear-gradient(90deg,#64748b,#a9aed6)'></i></div></div><div class='bz'><div class='l'><span>Nach −60 %</span><span>400 €</span></div><div class='s'><i style='width:40%;background:linear-gradient(90deg,#be123c,#fda4af)'></i></div></div><div class='bz'><div class='l'><span>Nach +10 %</span><span>440 €</span></div><div class='s'><i style='width:44%;background:linear-gradient(90deg,#059669,#5eead4)'></i></div></div></div><div class='hinweis'><p>Zurück auf 1.000 € bräuchte es noch einmal rund +127&nbsp;%.</p></div><p style='font-size:30px;color:#a9aed6'>Beispielrechnung mit runden Zahlen. Keine Prognose.</p>"
+  },
+  {
+   "html": "<h2>Was sagen die <em>Kennzahlen?</em></h2><div class='zwei'><div class='box a'><h3>KGV rund 13</h3><p>Du zahlst rund <b>13 erwartete Jahres­gewinne</b> (bis Mai 2027).</p></div><div class='box a'><h3>Dividende ≈&nbsp;1,8&nbsp;%</h3><p>Pro 100 € <b>rund 1,80&nbsp;€</b> im Jahr (2 $ je Aktie).</p></div></div><p style='font-size:38px'>Aber: Oracle hat rund <b>135 Mrd. $ Schulden</b> und baut weiter teure Rechenzentren.</p><div class='hinweis'><p>Ein Wert sagt nichts über die Zukunft. Er ist nur ein Blick auf heute.</p></div><p style='font-size:30px;color:#c7cbf2'>Kurs 108,32 $, Jahreshoch 250,25 $. Erwarteter bereinigter Gewinn je Aktie: rund 8,15 $. Stand 15.12.2026.</p>"
+  },
+  {
+   "html": "<h2>So prüfst du das <em>selbst</em></h2><p><b>1.</b> Verdient die Firma Geld oder leiht sie es sich?</p><p><b>2.</b> Wann sollen sich die Rechenzentren auszahlen?</p><p><b>3.</b> Hat sich mein Grund geändert oder nur der Kurs?</p><p style='font-size:36px;color:#c7cbf2'>Unruhe bei solchen Zahlen ist normal. Entscheide nach Plan, nicht nach Bauch.</p><p style='font-size:40px;font-weight:800'>Fast +10 %, aber weit unter dem Hoch: Was fühlst du? 😊 oder 🤔 👇</p><p style='font-size:30px;color:#c7cbf2'>Offenlegung: Ich halte die Aktie nicht. Keine Anlageberatung, keine Kaufempfehlung.</p><p style='font-size:36px;font-weight:800;color:#7ee7d8'>Folge @depiq.io – Freitag kommt der nächste Check</p>"
+  }
+ ]
+}
