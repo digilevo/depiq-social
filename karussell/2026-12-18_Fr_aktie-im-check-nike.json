@@ -1,0 +1,26 @@
+{
+ "serie": "AKTIE IM CHECK",
+ "design": "hell",
+ "thema": {
+  "name": "Aktien & Börse",
+  "farbe": "#2563eb",
+  "symbol": "M3 17l6-6 4 4 8-8M14 7h7v7"
+ },
+ "seiten": [
+  {
+   "html": "<p class='unter' style='font-size:46px'>Jeder kennt die Marke. Und trotzdem fällt deine Aktie.</p><h1 style='font-size:88px'>Nike:<br><em>China −29 %</em></h1><p style='font-size:30px;color:#a9aed6'>Stand 18.12.2026, vorbörslich. 🔖 Speichern</p>"
+  },
+  {
+   "html": "<h2>Was steckt <em>dahinter?</em></h2><style>.k .box{padding:24px 26px;gap:8px}.k .box p{font-size:36px}.k .sym{font-size:56px}</style><div class='zwei k'><div class='box b'><div class='sym'>🌏</div><h3>China kauft weniger</h3><p>Umsatz −29 % auf rund 1,0 Mrd. $.</p></div><div class='box b'><div class='sym'>📉</div><h3>Überall weniger</h3><p>Alle Regionen im Minus. Gesamt: −11 % auf 11,0 Mrd. $.</p></div><div class='box a'><div class='sym'>📦</div><h3>Lager kleiner</h3><p>Der Warenbestand sinkt um 3 %.</p></div><div class='box a'><div class='sym'>🧮</div><h3>Marge hält</h3><p>Von 100 $ Umsatz bleiben 40,80 $ nach Warenkosten.</p></div></div><p style='font-size:30px;color:#a9aed6'>2. Quartal Geschäftsjahr 2027 (bis 30.11.2026), gemeldet Do 17.12. nach US-Börsenschluss. Gewinn je Aktie 0,37 $ (Vorjahr 0,53 $, erwartet 0,38–0,39 $).</p>"
+  },
+  {
+   "html": "<h2>Warum ist der Weg zurück <em>so weit?</em></h2><p><b>Beispiel:</b> Du hast 1.000 €. Die Aktie fällt um 80 %.</p><div class='balken'><div class='bz'><div class='l'><span>Am Anfang</span><span>1.000 €</span></div><div class='s'><i style='width:100%;background:linear-gradient(90deg,#64748b,#a9aed6)'></i></div></div><div class='bz'><div class='l'><span>Nach −80 %</span><span>200 €</span></div><div class='s'><i style='width:20%;background:linear-gradient(90deg,#be123c,#fda4af)'></i></div></div><div class='bz'><div class='l'><span>Dann +80 %</span><span>360 €</span></div><div class='s'><i style='width:36%;background:linear-gradient(90deg,#2563eb,#93c5fd)'></i></div></div></div><div class='hinweis'><p>Für die 1.000 € brauchst du +400 %. Nicht +80 %.</p></div><p style='font-size:30px;color:#a9aed6'>Nike steht rund 80 % unter dem Rekordhoch von November 2021. Beispielrechnung mit runden Zahlen. Keine Prognose.</p>"
+  },
+  {
+   "html": "<h2>Was sagen die <em>Kennzahlen?</em></h2><div class='zwei'><div class='box a'><h3>KGV rund 27</h3><p>Du zahlst rund <b>27 Jahres­gewinne</b> (erwarteter Gewinn 2027).</p></div><div class='box a'><h3>Dividende ≈&nbsp;4,8&nbsp;%</h3><p>Pro 100 € <b>rund 4,80&nbsp;€</b> im Jahr (0,41 $ je Quartal).</p></div></div><p style='font-size:38px'>Gut zu wissen: Die Dividende (1,64 $) ist <b>höher als der erwartete Gewinn</b> (1,15 bis 1,35 $ je Aktie).</p><div class='hinweis'><p>Ein Wert sagt nichts über die Zukunft. Er ist nur ein Blick auf heute.</p></div><p style='font-size:30px;color:#c7cbf2'>Kurs 34,01 $ (Schluss 17.12.). Gewinn laut Nike-Prognose, bereinigt. Mit dem Gewinn der letzten 12 Monate: KGV rund 18.</p>"
+  },
+  {
+   "html": "<h2>So prüfst du das <em>selbst</em></h2><p><b>1.</b> Verkauft die Firma weniger oder nur langsamer mehr?</p><p><b>2.</b> Reicht der Gewinn für die Dividende?</p><p><b>3.</b> Hat sich mein Grund geändert oder nur der Kurs?</p><p style='font-size:36px;color:#c7cbf2'>Unruhe bei solchen Zahlen ist normal. Entscheide nach Plan, nicht nach Bauch.</p><p style='font-size:40px;font-weight:800'>China −29 %: Hat dich das überrascht? JA oder NEIN 👇</p><p style='font-size:30px;color:#c7cbf2'>Offenlegung: Ich halte die Aktie nicht. Keine Anlageberatung, keine Kaufempfehlung.</p><p style='font-size:36px;font-weight:800;color:#7ee7d8'>Folge @depiq.io – Montag kommt der nächste Check</p>"
+  }
+ ]
+}

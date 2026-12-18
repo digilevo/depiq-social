@@ -1,0 +1,39 @@
+{
+ "thema": {
+  "name": "Aktien & Börse",
+  "farbe": "#2563eb",
+  "symbol": "M3 17l6-6 4 4 8-8M14 7h7v7"
+ },
+ "emoji": "👟",
+ "titel": "Jeder kennt sie. Trotzdem rot?",
+ "satz": "Nike verkauft in China 29 % weniger. Und deine Aktie gibt nach.",
+ "gross": {
+  "zahl": "−29 %",
+  "text": "Umsatz in China"
+ },
+ "balken": [
+  {
+   "name": "China",
+   "wert": -28.7,
+   "text": "−29 %"
+  },
+  {
+   "name": "Europa*",
+   "wert": -12.3,
+   "text": "−12 %"
+  },
+  {
+   "name": "Nordamerika",
+   "wert": -7.5,
+   "text": "−8 %"
+  },
+  {
+   "name": "Nike gesamt",
+   "wert": -11.3,
+   "text": "−11 %"
+  }
+ ],
+ "hervor": 0,
+ "frage": "Hat dich das überrascht? JA oder NEIN 👇",
+ "quelle": "Stand 18.12.2026 · Nike, Reuters · *mit Nahost, Afrika"
+}
