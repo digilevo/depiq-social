@@ -27,7 +27,7 @@ Dienstags und donnerstags zusätzlich ein Sprechtext für Jürgen in `selbst/JJJ
   - Bei „ÜBERLAUF“ kürzen. Bild ansehen (Read): Gesicht, Blase, Zahl und Logo sichtbar. In „Bereits behandelt“ „Test C: Gefühlskarte“ bzw. „Tweet-Karte“ notieren.
 - **Hinweis am Ende** statt der depiq-Zeile: „📘 Mein E-Book „Depot-IQ“ ist da: kostenlos holen, Link im Profil. Auch als Buch bei Amazon.“
 - **Haken:** ab 16.12. immer Schmerz-/Widerspruchs-Haken (Test A mit Geschichten-Haken „Beispiel: <Vorname> …“ am 14.12. zurückgenommen, zwei Wochen schwächer).
-- **YouTube-Titel-Test (Test B):** bis 06.12. und 14.–20.12. „Gefühl zuerst“, 07.–13.12. wie bisher. In „Bereits behandelt“ notieren.
+- **YouTube-Titel (ab 21.12.2026):** wieder „<Firma>: <Aussage> – <Frage>? Einfach erklärt“, höchstens 70 Zeichen (Test B „Gefühl zuerst“ am 21.12. zurückgenommen, siehe auswertung/protokoll.md).
 
 ## Design: immer hell (ab 17.11.2026, Jürgen: „wir haben definiert, alles im hell-modus umzustellen“)
 Jede Folge im hellen Design: in der JSON `"design": "hell"` setzen (gleiches Rendern mit `render-karussell.js`). Kein Wechsel hell/dunkel mehr; der Test 16.11.–27.11. ist beendet. Die dunkle Grundvorlage bleibt nur als Rückfall erhalten.
