@@ -6,7 +6,7 @@ Die Beispielrechnung: Start mit 500 € im Monat, 5 % Wertzuwachs pro Jahr, 25 J
 
 Zwei Erkenntnisse:
 
-1. Ehrlich gerechnet sind rund 68.800 € des Abstands mehr eigenes Geld. Rund 35.400 € kommen aus dem zusätzlichen Zuwachs. Nach 5 Jahren sind es erst rund 2.000 €.
+1. Ehrlich gerechnet sind rund 68.800 € des Abstands mehr eigenes Geld. Rund 35.400 € kommen aus dem zusätzlichen Zuwachs. Nach 5 Jahren beträgt der Abstand erst rund 2.000 €.
 
 2. Eine gleiche Rate wird real jedes Jahr kleiner. Bei 2 % Inflation sind 500 € im 25. Jahr nur noch rund 311 € heutiger Kaufkraft.
 
