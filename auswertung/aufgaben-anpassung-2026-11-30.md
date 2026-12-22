@@ -1,4 +1,6 @@
-# Anpassung der geplanten Aufgaben für den Start am 01.12.2026 (wartet auf Jürgens Freigabe)
+# Anpassung der geplanten Aufgaben für den Start am 01.12.2026 (erledigt am 22.12.2026)
+
+> **Erledigt am 22.12.2026 (Freigabe Jürgen):** Alle Punkte unten stehen jetzt im Text der geplanten Aufgaben „Aktie im Check“ und „Börsen-Frühstück“. Zusätzlich prüfen Börsen-Frühstück und Pinterest die Notbremse (`auswertung/autopilot-stopp.md`) und legen dann nur Entwürfe an. Nichts erneut anpassen.
 
 Die Wochenauswertung vom 30.11. darf geplante Aufgaben nicht selbst ändern; das geht nur, wenn Jürgen in der Sitzung antwortet. Bis dahin gilt laut RICHTLINIEN.md („Aktueller Stand (Autopilot)“), dass die LIESMICH-Dateien vor dem Aufgaben-Text Vorrang haben.
 
