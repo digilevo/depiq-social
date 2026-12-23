@@ -1,0 +1,34 @@
+{
+ "thema": {
+  "name": "Aktien & Börse",
+  "farbe": "#2563eb",
+  "symbol": "M3 17l6-6 4 4 8-8M14 7h7v7"
+ },
+ "emoji": "⚖️",
+ "titel": "Ein Gesetz. Und deine Aktie fällt.",
+ "satz": "Die USA wollen ASML Verkäufe nach China erschweren. Die Aktie fiel am Dienstag um rund 3 %.",
+ "gross": {
+  "zahl": "−3 %",
+  "text": "am Dienstag"
+ },
+ "balken": [
+  {
+   "name": "Hoch 30.06.",
+   "wert": 1741,
+   "text": "1.741 €"
+  },
+  {
+   "name": "Mo 21.12.",
+   "wert": 1295,
+   "text": "1.295 €"
+  },
+  {
+   "name": "Di 22.12.",
+   "wert": 1253,
+   "text": "1.253 €"
+  }
+ ],
+ "hervor": 2,
+ "frage": "Hat dich das überrascht? JA oder NEIN 👇",
+ "quelle": "Stand 23.12.2026 · invezz, boerse.de"
+}
