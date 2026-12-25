@@ -1,0 +1,34 @@
+{
+ "thema": {
+  "name": "Aktien & Börse",
+  "farbe": "#2563eb",
+  "symbol": "M3 17l6-6 4 4 8-8M14 7h7v7"
+ },
+ "emoji": "🚀",
+ "titel": "Rakete zurück. Aktie noch nicht.",
+ "satz": "SpaceX fing erstmals beide Raketenstufen wieder auf. Die Aktie stieg am Mittwoch um 3 %.",
+ "gross": {
+  "zahl": "+3 %",
+  "text": "am Mittwoch"
+ },
+ "balken": [
+  {
+   "name": "Rekordhoch",
+   "wert": 225.64,
+   "text": "225,64 $"
+  },
+  {
+   "name": "Di 22.12.",
+   "wert": 150.35,
+   "text": "150,35 $"
+  },
+  {
+   "name": "Mi 23.12.",
+   "wert": 154.91,
+   "text": "154,91 $"
+  }
+ ],
+ "hervor": 2,
+ "frage": "Hättest du mehr erwartet? JA oder NEIN 👇",
+ "quelle": "Stand 25.12.2026 · aktiencheck, swingfolio"
+}
