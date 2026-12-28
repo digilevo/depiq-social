@@ -1,0 +1,15 @@
+{
+ "thema": {"name": "Aktien & Börse", "farbe": "#2563eb", "symbol": "M3 17l6-6 4 4 8-8M14 7h7v7"},
+ "emoji": "☁️",
+ "titel": "Cloud +48 %. Aktie im Minus.",
+ "satz": "Microsofts Cloud wächst kräftig. Trotzdem liegt die Aktie seit Januar 3,5 % im Minus.",
+ "gross": {"zahl": "−3,5 %", "text": "seit Jahresbeginn"},
+ "balken": [
+  {"name": "Ende 2025", "wert": 483.62, "text": "483,62 $"},
+  {"name": "Rekord 4.11.", "wert": 555.80, "text": "555,80 $"},
+  {"name": "Do 24.12.", "wert": 466.63, "text": "466,63 $"}
+ ],
+ "hervor": 2,
+ "frage": "Hättest du das gedacht? JA oder NEIN 👇",
+ "quelle": "Stand 28.12.2026 · 247wallst, fourweekmba"
+}
