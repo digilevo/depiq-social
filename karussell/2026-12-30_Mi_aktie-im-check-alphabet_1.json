@@ -1,0 +1,15 @@
+{
+ "thema": {"name": "Aktien & Börse", "farbe": "#2563eb", "symbol": "M3 17l6-6 4 4 8-8M14 7h7v7"},
+ "emoji": "🔓",
+ "titel": "Google bestohlen. Und deine Aktie?",
+ "satz": "Ein Angreifer kopierte Code von zwei Gemini-Modellen. Die Aktie fiel am Dienstag um 1,6 %.",
+ "gross": {"zahl": "−1,6 %", "text": "am Dienstag"},
+ "balken": [
+  {"name": "Jahreshoch", "wert": 408.61, "text": "408,61 $"},
+  {"name": "Ende 2025", "wert": 313.00, "text": "313,00 $"},
+  {"name": "Di 29.12.", "wert": 285.55, "text": "285,55 $"}
+ ],
+ "hervor": 2,
+ "frage": "Was war dein erster Gedanke? 😱 oder 😌 👇",
+ "quelle": "Stand 30.12.2026 · TradingView, aktiencheck"
+}
