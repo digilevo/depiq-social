@@ -1,0 +1,15 @@
+{
+ "thema": {"name": "Aktien & Börse", "farbe": "#2563eb", "symbol": "M3 17l6-6 4 4 8-8M14 7h7v7"},
+ "emoji": "🧱",
+ "titel": "Zölle nerven. Diese Aktie springt.",
+ "satz": "Neuer US-Zoll auf Kupfer: Freeport-McMoRan stieg am Donnerstag um 12,5 %.",
+ "gross": {"zahl": "+12,5%", "text": "am 31.12."},
+ "balken": [
+  {"name": "Hoch 2026", "wert": 80.0, "text": "rund 80 $"},
+  {"name": "Mi 30.12.", "wert": 50.03, "text": "50,03 $"},
+  {"name": "Do 31.12.", "wert": 56.30, "text": "56,30 $"}
+ ],
+ "hervor": 2,
+ "frage": "Dein Gefühl bei so einem Sprung? 🤩 oder 😬 👇",
+ "quelle": "Schluss 31.12.2026 · Motley Fool, StockTitan, JKN"
+}
